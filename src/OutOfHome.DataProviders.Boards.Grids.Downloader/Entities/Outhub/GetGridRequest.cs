@@ -9,5 +9,5 @@ internal class GetGridRequest : IRequestPost, ICookieContainerRequest
 
     public List<Cookie> Cookies { get; } = [];
     public Uri GetUri() => new Uri(baseUri);
-    public HttpContent GetContent() => null;
+    public HttpContent? GetContent() => null;
 }
