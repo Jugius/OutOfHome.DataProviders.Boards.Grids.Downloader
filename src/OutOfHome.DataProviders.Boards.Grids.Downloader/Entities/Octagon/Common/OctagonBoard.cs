@@ -21,5 +21,7 @@ public sealed record OctagonBoard(
     [property: JsonPropertyName("grade")] int Grade,
     [property: JsonPropertyName("isIlluminated")] bool IsIlluminated,
     [property: JsonPropertyName("placementRequirementsUrl")] string? PlacementRequirementsUrl,
+    [property: JsonPropertyName("photoThumbnailUrl")] string? PhotoThumbnailUrl,
+    [property: JsonPropertyName("photoPreviewUrl")] string? PhotoPreviewUrl,
     [property: JsonPropertyName("availability")] string Availability,
     [property: JsonPropertyName("availabilitySummary")] string AvailabilitySummary);
